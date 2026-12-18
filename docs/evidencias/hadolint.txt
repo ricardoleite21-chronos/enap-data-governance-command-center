@@ -1,0 +1,2 @@
+Haskell Dockerfile Linter 2.14.0
+PASS: Hadolint Dockerfile (exit 0)

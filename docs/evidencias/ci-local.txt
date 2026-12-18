@@ -1,0 +1,78 @@
+All checks passed!
+{
+  "run_id": "968dd3e5bce4665b77ea822cc40766ca1bb57486cd93e2f2cc389481681c2ccb",
+  "as_of": "2026-01-15",
+  "source": "synthetic",
+  "raw_rows": 1515,
+  "accepted_rows": 1335,
+  "quarantined_rows": 180,
+  "accepted_with_freshness_warning": 38,
+  "acceptance_pct": 88.12,
+  "weighted_quality_pct": 97.98,
+  "rules_meeting_target": 1,
+  "total_rules": 9,
+  "total_violations": 294,
+  "quality_gate": "REVIEW"
+}
+MATCH mart_region.csv
+MATCH mart_school.csv
+MATCH quarantine.csv
+MATCH rule_metrics.csv
+MATCH summary.json
+MATCH violations.csv
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/18 20:07:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/18 20:07:41 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: a0:54:b4:fd:85:b5:39:38
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+[Stage 0:>    (0 + 2) / 2][Stage 1:>    (0 + 0) / 2][Stage 2:>    (0 + 0) / 2]
+
+[Stage 0:==>  (1 + 1) / 2][Stage 1:>    (0 + 1) / 2][Stage 2:>    (0 + 0) / 2]
+
+[Stage 2:=============================>                             (1 + 1) / 2]
+
+                                                                                
+{
+  "engine": "Apache Spark local[2]",
+  "spark_version": "4.0.1",
+  "snapshot": "968dd3e5bce4665b77ea822cc40766ca1bb57486cd93e2f2cc389481681c2ccb",
+  "rows_compared": 1515,
+  "violations_compared": 294,
+  "checks": {
+    "raw_rows": true,
+    "accepted_rows": true,
+    "quarantine_row_ids": true,
+    "rule_violations_row_ids": true,
+    "accepted_freshness_warnings": true
+  },
+  "result": "PASS"
+}
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: <project-root>
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.0.0, anyio-4.14.2
+collected 20 items
+
+tests/test_dashboard.py ...                                              [ 15%]
+tests/test_pipeline.py .................                                 [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------
+app.py                                 82      0   100%
+src/command_center/__init__.py          1      0   100%
+src/command_center/cli.py              24      1    96%   30
+src/command_center/generate.py         46      0   100%
+src/command_center/pipeline.py        102      3    97%   53, 117, 119
+src/command_center/spark_check.py      60     13    78%   23, 93-103, 107
+-----------------------------------------------------------------
+TOTAL                                 315     17    95%
+============================= 20 passed in 14.36s ==============================

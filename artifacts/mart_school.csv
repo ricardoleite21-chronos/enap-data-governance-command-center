@@ -1,0 +1,7 @@
+school_id,school_name,region,accepted,completed,freshness_warnings,total_hours,completion_pct
+E001,Horizonte,Norte,200,96,6,13190.0,48.0
+E002,Veredas,Nordeste,238,113,10,15648.0,47.48
+E003,Ponte Nova,Centro-Oeste,217,92,3,14070.0,42.4
+E004,Navegar,Sudeste,231,99,5,15013.0,42.86
+E005,Campos,Sul,231,104,10,15561.0,45.02
+E006,Aurora,Sudeste,218,94,4,13530.0,43.12

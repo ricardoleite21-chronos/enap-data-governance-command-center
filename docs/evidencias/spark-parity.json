@@ -1,0 +1,15 @@
+{
+  "engine": "Apache Spark local[2]",
+  "spark_version": "4.0.1",
+  "snapshot": "968dd3e5bce4665b77ea822cc40766ca1bb57486cd93e2f2cc389481681c2ccb",
+  "rows_compared": 1515,
+  "violations_compared": 294,
+  "checks": {
+    "raw_rows": true,
+    "accepted_rows": true,
+    "quarantine_row_ids": true,
+    "rule_violations_row_ids": true,
+    "accepted_freshness_warnings": true
+  },
+  "result": "PASS"
+}

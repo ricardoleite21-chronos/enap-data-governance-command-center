@@ -1,0 +1,22 @@
+Docker Compose version v2.40.3
+PASS: Compose CLI config --quiet (exit 0)
+name: enap-data-governance-command-center-v11
+services:
+  dashboard:
+    build:
+      context: <project-root>
+      dockerfile: Dockerfile
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 8501
+        published: "8501"
+        protocol: tcp
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+networks:
+  default:
+    name: enap-data-governance-command-center-v11_default

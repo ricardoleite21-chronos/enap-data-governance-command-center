@@ -1,0 +1,11 @@
+[
+  {"id":"R01","dimension":"Completude","name":"Campos obrigatórios","flag":"required_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Steward"},
+  {"id":"R02","dimension":"Unicidade","name":"Matrícula única (primeira ocorrência)","flag":"unique_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Engineer"},
+  {"id":"R03","dimension":"Validade","name":"Formato de identificadores","flag":"id_ok","severity":"BLOCK","weight":2,"threshold_pct":99,"owner":"Data Steward"},
+  {"id":"R04","dimension":"Integridade","name":"Escola cadastrada","flag":"school_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Owner"},
+  {"id":"R05","dimension":"Integridade","name":"Curso cadastrado","flag":"course_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Owner"},
+  {"id":"R06","dimension":"Validade","name":"Status permitido","flag":"status_ok","severity":"BLOCK","weight":2,"threshold_pct":99,"owner":"Data Steward"},
+  {"id":"R07","dimension":"Consistência","name":"Carga horária coerente","flag":"hours_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Steward"},
+  {"id":"R08","dimension":"Validade","name":"Datas válidas e ordenadas","flag":"dates_ok","severity":"BLOCK","weight":3,"threshold_pct":99,"owner":"Data Engineer"},
+  {"id":"R09","dimension":"Atualidade","name":"Atualização em até 30 dias","flag":"fresh_ok","severity":"WARN","weight":1,"threshold_pct":97,"owner":"DataOps"}
+]

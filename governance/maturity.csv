@@ -1,0 +1,6 @@
+area,current,target,evidence,next_action
+Governança e responsabilidade,2,4,Política e RACI definidos no laboratório,Aprovação formal e revisão periódica
+Qualidade de dados,3,4,Regras e testes locais,Estabelecer SLAs e tendência histórica
+Metadados e lineage,3,4,Catálogo glossário e dependências documentados,Integrar descoberta automática
+Arquitetura e integração,3,4,ETL e modelo dimensional reproduzíveis,Automatizar orquestração em ambiente compartilhado
+Segurança e privacidade,2,4,Classificação e minimização no cenário fictício,Aplicar IAM e auditoria no ambiente autorizado

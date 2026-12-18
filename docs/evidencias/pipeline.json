@@ -1,0 +1,15 @@
+{
+  "run_id": "968dd3e5bce4665b77ea822cc40766ca1bb57486cd93e2f2cc389481681c2ccb",
+  "as_of": "2026-01-15",
+  "source": "synthetic",
+  "raw_rows": 1515,
+  "accepted_rows": 1335,
+  "quarantined_rows": 180,
+  "accepted_with_freshness_warning": 38,
+  "acceptance_pct": 88.12,
+  "weighted_quality_pct": 97.98,
+  "rules_meeting_target": 1,
+  "total_rules": 9,
+  "total_violations": 294,
+  "quality_gate": "REVIEW"
+}

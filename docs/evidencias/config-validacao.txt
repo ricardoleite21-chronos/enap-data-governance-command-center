@@ -1,0 +1,7 @@
+Docker Compose nativo 2.40.3: configuração validada (ver compose-config.txt).
+Hadolint 2.14.0: Dockerfile aprovado (ver hadolint.txt).
+Actionlint 1.7.7: workflow aprovado (ver actionlint.txt).
+Rotina funcional equivalente ao CI: ver ci-local.txt.
+Execução Docker Compose: tentativa bloqueada por acesso ao daemon (ver docker-runtime.txt).
+GitHub Actions remoto: não executado, requer publicação do workflow na branch padrão.
+As verificações locais não substituem execução real do contêiner ou do runner hospedado.

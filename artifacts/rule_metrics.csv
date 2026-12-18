@@ -1,0 +1,10 @@
+id,dimension,name,flag,severity,weight,threshold_pct,owner,evaluated,passed,failed,pass_pct,meets_target
+R01,Completude,Campos obrigatórios,required_ok,BLOCK,3,99,Data Steward,1515,1480,35,97.69,False
+R02,Unicidade,Matrícula única (primeira ocorrência),unique_ok,BLOCK,3,99,Data Engineer,1515,1500,15,99.01,True
+R03,Validade,Formato de identificadores,id_ok,BLOCK,2,99,Data Steward,1515,1480,35,97.69,False
+R04,Integridade,Escola cadastrada,school_ok,BLOCK,3,99,Data Owner,1515,1491,24,98.42,False
+R05,Integridade,Curso cadastrado,course_ok,BLOCK,3,99,Data Owner,1515,1497,18,98.81,False
+R06,Validade,Status permitido,status_ok,BLOCK,2,99,Data Steward,1515,1486,29,98.09,False
+R07,Consistência,Carga horária coerente,hours_ok,BLOCK,3,99,Data Steward,1515,1474,41,97.29,False
+R08,Validade,Datas válidas e ordenadas,dates_ok,BLOCK,3,99,Data Engineer,1515,1475,40,97.36,False
+R09,Atualidade,Atualização em até 30 dias,fresh_ok,WARN,1,97,DataOps,1515,1458,57,96.24,False

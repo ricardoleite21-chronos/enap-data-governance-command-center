@@ -1,0 +1,10 @@
+asset,layer,grain,primary_key,owner,steward,classification,refresh,description
+raw_enrollments,Raw,Uma linha recebida,row_id,Gestão Acadêmica,Operações Acadêmicas,Interno-sintético,Diária simulada,Snapshot bruto com defeitos intencionais
+dim_school,Reference,Uma escola,school_id,Gestão Acadêmica,Operações Acadêmicas,Público-fictício,Sob demanda,Escolas e regiões fictícias
+dim_course,Reference,Um curso,course_id,Gestão Acadêmica,Operações Acadêmicas,Público-fictício,Sob demanda,Cursos e cargas horárias fictícias
+assessment,Staging,Uma linha avaliada,row_id,Gestão de Dados,Data Quality,Interno-sintético,Por execução,Indicadores booleanos das regras
+violations,Control,Uma falha por linha e regra,row_id + rule_id,Gestão de Dados,Data Quality,Interno-sintético,Por execução,Evidência detalhada de violações
+quarantine,Control,Uma linha bloqueada,row_id,Gestão de Dados,Data Quality,Interno-sintético,Por execução,Registros rejeitados sem identificador de estudante
+fact_enrollment,Curated,Uma matrícula válida,enrollment_id,Gestão Acadêmica,Operações Acadêmicas,Interno-sintético,Diária simulada,Matrículas aceitas com advertência de atualização
+mart_school,Serving,Uma escola,school_id,Gestão Acadêmica,BI,Agregado-fictício,Diária simulada,Indicadores de conclusão por escola
+mart_region,Serving,Uma região,region,Gestão Acadêmica,BI,Agregado-fictício,Diária simulada,Indicadores por região

@@ -1,0 +1,6 @@
+MATCH mart_region.csv
+MATCH mart_school.csv
+MATCH quarantine.csv
+MATCH rule_metrics.csv
+MATCH summary.json
+MATCH violations.csv

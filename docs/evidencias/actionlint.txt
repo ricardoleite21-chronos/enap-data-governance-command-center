@@ -1,0 +1,6 @@
+1.7.7
+installed by downloading from release page
+built with go1.23.4 compiler for linux/amd64
+PASS: Actionlint (exit 0)
+PASS: bash -n scripts/ci_local.sh
+PASS: bash -n scripts/smoke_compose.sh

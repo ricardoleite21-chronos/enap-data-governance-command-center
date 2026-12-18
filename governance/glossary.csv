@@ -1,0 +1,10 @@
+term,definition,owner
+Matrícula,Registro da associação fictícia de estudante escola e curso,Gestão Acadêmica
+Data de referência,Data fixa usada na avaliação do snapshot,Gestão de Dados
+Registro aceito,Linha sem violação de regra bloqueante,Data Quality
+Registro em quarentena,Linha com uma ou mais violações bloqueantes,Data Quality
+Taxa de aceitação,Registros aceitos divididos pelo total de linhas brutas,Data Quality
+Score ponderado,Oportunidades válidas ponderadas divididas por todas as oportunidades ponderadas,Data Quality
+Conclusão,Matrícula aceita com status COMPLETED,Gestão Acadêmica
+Taxa de conclusão,Matrículas aceitas concluídas divididas pelas matrículas aceitas,BI
+Atualidade,Intervalo de no máximo 30 dias entre atualização e data de referência,DataOps

@@ -1,0 +1,12 @@
+source,target,transformation
+raw_enrollments,assessment,Tipagem tolerante e avaliação por linha
+dim_school,assessment,Junção à dimensão escola
+dim_course,assessment,Junção à dimensão curso
+assessment,violations,Expansão de flags inválidas
+assessment,quarantine,Identificação de registros bloqueados
+violations,quarantine,Agregação das regras bloqueantes
+assessment,fact_enrollment,Projeção tipada e inclusão da advertência
+violations,fact_enrollment,Anti-join de violações bloqueantes
+fact_enrollment,mart_school,Agregação por escola
+dim_school,mart_school,Preservação das escolas sem matrículas
+mart_school,mart_region,Agregação por região
