@@ -6,8 +6,8 @@
 [![DuckDB](https://img.shields.io/badge/DuckDB-1.5.0-FFF000?style=flat-square&logo=duckdb&logoColor=black)](https://duckdb.org/)
 [![Apache Spark](https://img.shields.io/badge/Spark-4.0.1%20%7C%20paridade-E25A1C?style=flat-square&logo=apachespark&logoColor=white)](docs/evidencias/spark-parity.json)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](app.py)
-[![Testes locais](https://img.shields.io/badge/Testes%20locais-20%20aprovados-198754?style=flat-square)](docs/evidencias/pytest.txt)
-[![Coverage](https://img.shields.io/badge/Cobertura-95%25-198754?style=flat-square)](docs/evidencias/pytest.txt)
+[![Testes locais](https://img.shields.io/badge/Testes%20locais-27%20aprovados-198754?style=flat-square)](docs/evidencias/pytest-2026-12-30.txt)
+[![Coverage](https://img.shields.io/badge/Cobertura-100%25-198754?style=flat-square)](docs/evidencias/pytest-2026-12-30.txt)
 [![Ruff](https://img.shields.io/badge/Ruff-lint%20aprovado-198754?style=flat-square)](docs/evidencias/ruff.txt)
 [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-config%20validada-2496ED?style=flat-square&logo=docker&logoColor=white)](docs/evidencias/compose-config.txt)
 [![Hadolint](https://img.shields.io/badge/Dockerfile-lint%20aprovado-198754?style=flat-square)](docs/evidencias/hadolint.txt)
@@ -200,7 +200,7 @@ O motor Spark é nativo em modo local, não uma simulação com Pandas.
 ### 4. Testes e lint
 
 ```bash
-python -m pytest --cov=command_center --cov=app --cov-report=term-missing
+python -m pytest --cov=command_center --cov=app --cov-report=term-missing --cov-fail-under=100
 python -m ruff check .
 python scripts/render_report.py
 ```
@@ -248,17 +248,17 @@ Também é possível acioná-los manualmente por Run workflow.
 |---|---|---|
 | Pipeline Python / Pandas / DuckDB | Executado | [Resumo](docs/evidencias/pipeline.json) |
 | PySpark 4.0.1 / Java 21 | Executado nativamente, paridade aprovada | [Comparação](docs/evidencias/spark-parity.json) |
-| Testes unitários, integração, Spark e dashboard | 20 aprovados | [Pytest](docs/evidencias/pytest.txt) |
-| Cobertura | 95% (arredondada pelo relatório) | [Pytest](docs/evidencias/pytest.txt) |
+| Testes unitários, integração, Spark e dashboard | 27 aprovados (100%) | [Pytest](docs/evidencias/pytest-2026-12-30.txt) |
+| Cobertura | 100% (315/315 instruções Python) | [Pytest](docs/evidencias/pytest-2026-12-30.txt) |
 | Dashboard Streamlit | AppTest e servidor local verificados | [Health check](docs/evidencias/streamlit.txt) |
 | Reprodutibilidade dos CSVs e JSON | Igualdade verificada | [Comparação](docs/evidencias/reproducibilidade.txt) |
 | Lint Python | Aprovado | [Ruff](docs/evidencias/ruff.txt) |
 | Docker Compose 2.40.3 | Configuração validada pela CLI nativa | [Compose config](docs/evidencias/compose-config.txt) |
 | Dockerfile | Hadolint 2.14.0 aprovado | [Lint](docs/evidencias/hadolint.txt) |
 | GitHub Actions — workflow | Actionlint 1.7.7 aprovado | [Validação](docs/evidencias/actionlint.txt) |
-| CI funcional local | Executada: lint, ETL, reprodução, Spark e 20 testes | [Log completo](docs/evidencias/ci-local.txt) |
+| CI funcional local | Executada na versão original: lint, ETL, reprodução, Spark e 20 testes | [Log completo](docs/evidencias/ci-local.txt) |
 | Docker — contêiner | Tentativa de execução bloqueada pelo daemon indisponível | [Log da tentativa](docs/evidencias/docker-runtime.txt) |
-| GitHub Actions — runner remoto | Configurado para executar CI e smoke test após publicação | [Workflow](.github/workflows/ci.yml) |
+| GitHub Actions — runner remoto | Workflow restaurado com limiar de 100%; execução remota pendente | [Workflow](.github/workflows/ci.yml) |
 
 A rotina funcional de CI foi executada localmente. A CI remota também executará build e smoke test
 do contêiner por meio do Docker Compose. Os badges estáticos referem-se somente às verificações
