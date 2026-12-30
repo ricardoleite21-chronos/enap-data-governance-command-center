@@ -1,0 +1,21 @@
+Local validation — 30 December 2026
+Python 3.12.16 / pytest 9.0.2 / coverage 7.18.1
+Native Spark 4.0.1 and Java 21; DuckDB 1.5.0, Streamlit AppTest.
+Command: python -m pytest --cov=command_center --cov=app --cov-report=term-missing --cov-fail-under=100
+
+27 passed in 19.97s; no skips or failures.
+
+Name                                Stmts   Miss  Cover
+-------------------------------------------------------
+app.py                                 82      0   100%
+src/command_center/__init__.py          1      0   100%
+src/command_center/cli.py              24      0   100%
+src/command_center/generate.py         46      0   100%
+src/command_center/pipeline.py        102      0   100%
+src/command_center/spark_check.py      60      0   100%
+-------------------------------------------------------
+TOTAL                                 315      0   100%
+
+Ruff: All checks passed.
+Seven regression tests cover blank dimension values, two invalid mart mutations rejected before publication, CLI entry point, wrong Spark snapshot date, native Spark CLI and failed parity exit status.
+Docker smoke test on hosted GitHub Actions remains pending; no native Docker execution claimed.
